@@ -1,0 +1,77 @@
+# Cụm Hadoop 3.4.1: 1 master + 3 worker trên một máy.
+#   master : NameNode (HDFS), ResourceManager (YARN), JobHistory Server
+#   worker : DataNode (HDFS) + NodeManager (YARN) cùng một container, để task đọc block HDFS ngay tại chỗ
+#
+# Khởi động : scripts/03_cluster_up.ps1   (hoặc: docker compose -f cluster/docker-compose.yml up -d)
+# Giao diện : NameNode http://localhost:9870 | YARN http://localhost:8088 | JobHistory http://localhost:19888
+# Dữ liệu HDFS nằm trong các volume *-data, còn nguyên sau "docker compose down".
+# Muốn xóa sạch HDFS: "docker compose down -v".
+
+name: taxi-hadoop
+
+x-hadoop: &hadoop
+  image: apache/hadoop:3.4.1
+  env_file: ./hadoop.env
+  restart: unless-stopped
+  volumes:
+    # Cả thư mục Project được gắn vào /project: container đọc CSV, jar, script và ghi kết quả ra đây
+    - ..:/project
+
+services:
+  master:
+    <<: *hadoop
+    hostname: master
+    container_name: master
+    environment:
+      # Lần đầu chạy (chưa có thư mục này) image sẽ tự format NameNode
+      ENSURE_NAMENODE_DIR: /data/namenode
+      HADOOP_HEAPSIZE_MAX: 384m
+      HADOOP_CLIENT_OPTS: -Xmx512m
+    command: ["bash", "/project/cluster/scripts/start_master.sh"]
+    volumes:
+      - ..:/project
+      - master-data:/data
+    ports:
+      - "9870:9870"   # NameNode UI
+      - "8088:8088"   # ResourceManager UI
+      - "19888:19888" # JobHistory UI
+
+  worker1:
+    <<: *hadoop
+    hostname: worker1
+    container_name: worker1
+    environment: &worker-env
+      HADOOP_HEAPSIZE_MAX: 256m
+    command: ["bash", "/project/cluster/scripts/start_worker.sh"]
+    volumes:
+      - ..:/project
+      - worker1-data:/data
+    depends_on: [master]
+
+  worker2:
+    <<: *hadoop
+    hostname: worker2
+    container_name: worker2
+    environment: *worker-env
+    command: ["bash", "/project/cluster/scripts/start_worker.sh"]
+    volumes:
+      - ..:/project
+      - worker2-data:/data
+    depends_on: [master]
+
+  worker3:
+    <<: *hadoop
+    hostname: worker3
+    container_name: worker3
+    environment: *worker-env
+    command: ["bash", "/project/cluster/scripts/start_worker.sh"]
+    volumes:
+      - ..:/project
+      - worker3-data:/data
+    depends_on: [master]
+
+volumes:
+  master-data:
+  worker1-data:
+  worker2-data:
+  worker3-data:

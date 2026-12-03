@@ -1,0 +1,31 @@
+# Dữ liệu (tải lại hoặc sinh lại được)
+data/raw/
+data/csv/
+data/sample/
+*.parquet
+
+# Môi trường Python
+.venv/
+__pycache__/
+*.pyc
+
+# Java / Maven
+mapreduce/target/
+
+# Kết quả kéo từ HDFS (chạy lại 07_fetch_results.ps1). Giữ lại số liệu benchmark và tóm tắt.
+results/**
+!results/*/
+!results/benchmark/benchmark.csv
+!results/benchmark/benchmark_summary.csv
+!results/*/findings.md
+!results/*/timings.csv
+!results/*/validation.txt
+!results/*/q6_flex_check.csv
+
+# IDE / hệ điều hành
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini

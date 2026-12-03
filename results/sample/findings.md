@@ -1,0 +1,45 @@
+# Tóm tắt phát hiện (sample)
+
+- **Q0**: 480,000 bản ghi thô, 441,517 hợp lệ (91.98%); loại 38,483 (8.02%)
+- **Q0**: R5 Số tiền: 16,530 bản ghi (3.44% tổng)
+- **Q0**: R2 Thời gian: 8,649 bản ghi (1.80% tổng)
+- **Q0**: R3 Quãng đường: 8,063 bản ghi (1.68% tổng)
+- **Q0**: R6 Mã khu vực: 3,804 bản ghi (0.79% tổng)
+- **Q0**: R4 Tốc độ: 1,437 bản ghi (0.30% tổng)
+- **Q0**: Vendor 7: tỷ lệ loại 100.00% trên 4,074 bản ghi; lý do chính R2 Thời gian (100% số bị loại)
+- **Q0**: Vendor 2: tỷ lệ loại 8.11% trên 376,654 bản ghi; lý do chính R5 Số tiền (54% số bị loại)
+- **Q0**: Vendor 1: tỷ lệ loại 3.89% trên 98,906 bản ghi; lý do chính R6 Mã khu vực (38% số bị loại)
+- **Q1**: Ngày thường cao điểm lúc 18h, thấp nhất lúc 3h, tỷ lệ đỉnh/đáy 14.5 lần
+- **Q1**: Cuối tuần cao điểm lúc 18h; số chuyến lúc 0–3h cuối tuần gấp 3.9 lần ngày thường
+- **Q1**: Giờ ổn định nhất (CV thấp nhất) ngày thường: 15h (CV 19.4%); biến động nhất: 3h (CV 94.0%)
+- **Q1**: Tháng đông nhất 2026-02 (663 chuyến/ngày), vắng nhất 2025-05 (564 chuyến/ngày)
+- **Q1**: 37 ngày bất thường (|lệch| > 25%), 6 ngày trùng ngày lễ; danh sách: results/sample/q1_anomalies.csv
+- **Q2**: JFK: 71.20 USD/chuyến (hạng 1), 1.66 USD/phút (hạng 6/208)
+- **Q2**: LGA: 59.69 USD/chuyến (hạng 2), 1.90 USD/phút (hạng 2/208)
+- **Q2**: Top 5 zone doanh thu/phút: Flushing Meadows-Corona Park (2.20); LaGuardia Airport (1.90); East Elmhurst (1.81); Maspeth (1.71); Kew Gardens (1.68)
+- **Q2**: Manhattan: cao nhất Sáng sớm 5–6h (1.77 USD/phút), thấp nhất Giữa ngày 10–15h (1.26 USD/phút)
+- **Q2**: Gini = 0.812; 10% khu vực đứng đầu tạo 68.2% doanh thu; 36/247 khu vực (15%) tạo 80% doanh thu
+- **Q3**: Manhattan ngày thường: tốc độ trung vị 10–15h 7.2 mph, lúc 3–5h 15.2 mph
+- **Q3**: Manhattan tắc nhất lúc 11h (chậm gấp 2.16 lần lúc thông thoáng)
+- **Q3**: Toàn thành phố: chỉ số tắc nghẽn cao điểm sáng 1.74, cao điểm chiều 1.92
+- **Q3**: Cặp borough khó đoán nhất (2–5 dặm, cao điểm chiều): Queens → Brooklyn, p90/p50 = 2.30
+- **Q4**: Thanh toán 1_CREDIT_CARD: 67.9% chuyến, tip TB 4.22 USD, 7.8% không tip
+- **Q4**: Thanh toán 0_FLEX_FARE: 21.4% chuyến, tip TB 0.41 USD, 91.4% không tip
+- **Q4**: Thanh toán 2_CASH: 9.5% chuyến, tip TB 0.00 USD, 100.0% không tip
+- **Q4**: Thanh toán 4_DISPUTE: 0.9% chuyến, tip TB 0.00 USD, 100.0% không tip
+- **Q4**: Chuyến trả thẻ: tip TB 25.0% tiền cước (±0.05), 7.8% không tip
+- **Q4**: Quãng đường (dặm): cao nhất 0-1 (31.5%), thấp nhất 20+ (16.6%)
+- **Q4**: Liên quan sân bay: cao nhất NON_AIRPORT (25.3%), thấp nhất AIRPORT_AIRPORT (18.4%)
+- **Q4**: Cơ sở Tip / tiền cước: 1.4% chuyến thẻ có tip ĐÚNG bằng 20/25/30% (3 bin trong 1.000 bin), 7.8% tip 0%
+- **Q4**: Cơ sở Tip / (tổng tiền − tip): 52.6% chuyến thẻ có tip ĐÚNG bằng 20/25/30% (3 bin trong 1.000 bin), 7.8% tip 0%
+- **Q5**: Tuyến đông nhất: Upper East Side South → Upper East Side North (2,190 chuyến)
+- **Q5**: 81.2% chuyến đi bắt đầu và kết thúc trong Manhattan
+- **Q5**: 18,226 cặp OD có chuyến; top 1% (182 cặp) chiếm 25.3% số chuyến
+- **Q5**: Trong 200 cặp hai chiều lớn nhất, chỉ số bất đối xứng TB 0.12; lệch nhất: JFK Airport ↔ Midtown South (0.60)
+- **Q5**: Sáng ngày thường – khu PHÁT khách mạnh nhất: East Elmhurst (-0.87); Kensington (-0.65); West Farms/Bronx River (-0.60)
+- **Q5**: Sáng ngày thường – khu HÚT khách mạnh nhất: Newark Airport (+1.00); Battery Park (+0.92); Financial District South (+0.69)
+- **Q6**: Suy ra 38 khu vực CBD từ dữ liệu phí 2025: Alphabet City, Battery Park, Battery Park City, Chinatown, Clinton East, Clinton West, East Chelsea, East Village ...
+- **Q6**: 2024H1 → 2025H1: chuyến CBD -7.4%, ngoài CBD -0.1% (DiD -7.4 điểm %); tốc độ CBD +0.12 mph, ngoài CBD -0.36 mph (DiD +0.48 mph)
+- **Q6**: 2025H1 → 2026H1: chuyến CBD +2.3%, ngoài CBD +8.3% (DiD -6.0 điểm %); tốc độ CBD -0.65 mph, ngoài CBD -0.96 mph (DiD +0.31 mph)
+- **Q6**: H1-2024 → H1-2025 (trước/sau thu phí): số chuyến đón trong CBD -7.0%, ngoài CBD -4.9%
+- **Q6**: H1-2025 → H1-2026: số chuyến đón trong CBD +0.3%, ngoài CBD +8.8%

@@ -1,0 +1,58 @@
+# Tóm tắt phát hiện (full)
+
+- **Q0**: 91,891,225 bản ghi thô, 84,347,245 hợp lệ (91.79%); loại 7,543,980 (8.21%)
+- **Q0**: R5 Số tiền: 3,291,901 bản ghi (3.58% tổng)
+- **Q0**: R2 Thời gian: 1,679,335 bản ghi (1.83% tổng)
+- **Q0**: R3 Quãng đường: 1,551,116 bản ghi (1.69% tổng)
+- **Q0**: R6 Mã khu vực: 727,370 bản ghi (0.79% tổng)
+- **Q0**: R4 Tốc độ: 293,810 bản ghi (0.32% tổng)
+- **Q0**: R1 Ngoài tháng: 448 bản ghi (0.00% tổng)
+- **Q0**: Vendor 7: tỷ lệ loại 100.00% trên 820,181 bản ghi; lý do chính R2 Thời gian (100% số bị loại)
+- **Q0**: Vendor 2: tỷ lệ loại 8.33% trên 72,199,245 bản ghi; lý do chính R5 Số tiền (55% số bị loại)
+- **Q0**: Vendor 6: tỷ lệ loại 5.75% trên 70,483 bản ghi; lý do chính R2 Thời gian (41% số bị loại)
+- **Q0**: Vendor 1: tỷ lệ loại 3.74% trên 18,801,316 bản ghi; lý do chính R6 Mã khu vực (39% số bị loại)
+- **Q1**: Ngày thường cao điểm lúc 18h, thấp nhất lúc 3h, tỷ lệ đỉnh/đáy 16.9 lần
+- **Q1**: Cuối tuần cao điểm lúc 18h; số chuyến lúc 0–3h cuối tuần gấp 4.1 lần ngày thường
+- **Q1**: Giờ ổn định nhất (CV thấp nhất) ngày thường: 13h (CV 10.8%); biến động nhất: 2h (CV 70.9%)
+- **Q1**: Tháng đông nhất 2025-05 (130,057 chuyến/ngày), vắng nhất 2025-08 (100,945 chuyến/ngày)
+- **Q1**: 31 ngày bất thường (|lệch| > 25%), 5 ngày trùng ngày lễ; danh sách: results/full/q1_anomalies.csv
+- **Q2**: JFK: 71.60 USD/chuyến (hạng 1), 1.65 USD/phút (hạng 7/229)
+- **Q2**: LGA: 60.01 USD/chuyến (hạng 3), 1.91 USD/phút (hạng 4/229)
+- **Q2**: Top 5 zone doanh thu/phút: Saint Michaels Cemetery/Woodside (2.51); Flushing Meadows-Corona Park (2.24); Randalls Island (2.07); LaGuardia Airport (1.91); East Elmhurst (1.85)
+- **Q2**: Manhattan: cao nhất Sáng sớm 5–6h (1.74 USD/phút), thấp nhất Giữa ngày 10–15h (1.27 USD/phút)
+- **Q2**: Gini = 0.822; 10% khu vực đứng đầu tạo 69.6% doanh thu; 36/260 khu vực (14%) tạo 80% doanh thu
+- **Q3**: Manhattan ngày thường: tốc độ trung vị 10–15h 7.2 mph, lúc 3–5h 15.5 mph
+- **Q3**: Manhattan tắc nhất lúc 11h (chậm gấp 2.20 lần lúc thông thoáng)
+- **Q3**: Toàn thành phố: chỉ số tắc nghẽn cao điểm sáng 1.76, cao điểm chiều 1.94
+- **Q3**: Cặp borough khó đoán nhất (2–5 dặm, cao điểm chiều): Queens → Brooklyn, p90/p50 = 1.73
+- **Q4**: Thanh toán 1_CREDIT_CARD: 68.1% chuyến, tip TB 4.23 USD, 7.7% không tip
+- **Q4**: Thanh toán 0_FLEX_FARE: 21.3% chuyến, tip TB 0.41 USD, 91.4% không tip
+- **Q4**: Thanh toán 2_CASH: 9.4% chuyến, tip TB 0.00 USD, 100.0% không tip
+- **Q4**: Thanh toán 4_DISPUTE: 0.9% chuyến, tip TB 0.01 USD, 99.9% không tip
+- **Q4**: Chuyến trả thẻ: tip TB 25.0% tiền cước (±0.00), 7.7% không tip
+- **Q4**: Quãng đường (dặm): cao nhất 0-1 (31.4%), thấp nhất 20+ (16.5%)
+- **Q4**: Liên quan sân bay: cao nhất NON_AIRPORT (25.3%), thấp nhất AIRPORT_AIRPORT (19.8%)
+- **Q4**: Cơ sở Tip / tiền cước: 1.4% chuyến thẻ có tip ĐÚNG bằng 20/25/30% (3 bin trong 1.000 bin), 7.8% tip 0%
+- **Q4**: Cơ sở Tip / (tổng tiền − tip): 52.7% chuyến thẻ có tip ĐÚNG bằng 20/25/30% (3 bin trong 1.000 bin), 7.8% tip 0%
+- **Q5**: Tuyến đông nhất: Upper East Side South → Upper East Side North (438,533 chuyến)
+- **Q5**: 81.2% chuyến đi bắt đầu và kết thúc trong Manhattan
+- **Q5**: 55,783 cặp OD có chuyến; top 1% (557 cặp) chiếm 48.5% số chuyến
+- **Q5**: Trong 200 cặp hai chiều lớn nhất, chỉ số bất đối xứng TB 0.11; lệch nhất: Clinton East ↔ JFK Airport (0.63)
+- **Q5**: Sáng ngày thường – khu PHÁT khách mạnh nhất: East Elmhurst (-0.75); Parkchester (-0.63); West Farms/Bronx River (-0.58)
+- **Q5**: Sáng ngày thường – khu HÚT khách mạnh nhất: Newark Airport (+1.00); Battery Park (+0.88); Brooklyn Navy Yard (+0.75)
+- **Q6**: Suy ra 39 khu vực CBD từ dữ liệu phí 2025: Alphabet City, Battery Park, Battery Park City, Chinatown, Clinton East, Clinton West, East Chelsea, East Village ...
+- **Q6**: 2024H1 → 2025H1: chuyến CBD +9.5%, ngoài CBD +18.4% (DiD -8.8 điểm %); tốc độ CBD +0.13 mph, ngoài CBD -0.31 mph (DiD +0.44 mph)
+- **Q6**: 2025H1 → 2026H1: chuyến CBD -3.4%, ngoài CBD +3.9% (DiD -7.3 điểm %); tốc độ CBD -0.69 mph, ngoài CBD -0.98 mph (DiD +0.29 mph)
+- **Q6**: H1-2024 → H1-2025 (trước/sau thu phí): số chuyến đón trong CBD +9.8%, ngoài CBD +14.6%
+- **Q6**: H1-2025 → H1-2026: số chuyến đón trong CBD -5.0%, ngoài CBD +3.5%
+- **E1**: Job 0 ETL (nặng I/O): 1 tháng 21 s → 18 tháng 127 s (dữ liệu ×18, thời gian ×6.0)
+- **E1**: Q2a (tổng hợp nhẹ): 1 tháng 19 s → 18 tháng 117 s (dữ liệu ×18, thời gian ×6.1)
+- **E1**: Q5a (shuffle lớn): 1 tháng 19 s → 18 tháng 120 s (dữ liệu ×18, thời gian ×6.2)
+- **E2**: Job 0 ETL (nặng I/O): speedup 3 node = 2.01, hiệu suất 67%
+- **E2**: Q2a (tổng hợp nhẹ): speedup 3 node = 2.41, hiệu suất 80%
+- **E2**: Q5a (shuffle lớn): speedup 3 node = 2.29, hiệu suất 76%
+- **E3**: q2a: combiner giảm shuffle 2963 → 5.6 MB, thời gian 94 → 51 s
+- **E3**: q5a: combiner giảm shuffle 966 → 50.0 MB, thời gian 62 → 46 s
+- **E4**: q5a: 1 reducer 45.8 s, 8 reducer 52.2 s (+14%)
+- **E5**: q5a: Không nén 62.3 s, Snappy 54.8 s (-12%); shuffle 966 → 59 MB
+- **E6**: q2a: 64 MB 57.8 s, 256 MB 37.9 s (-34%); số map 57 → 22

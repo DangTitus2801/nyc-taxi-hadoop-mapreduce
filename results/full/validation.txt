@@ -1,0 +1,5 @@
+[ĐẠT ] V1 bản ghi hợp lệ theo tháng: 24 tháng, tổng 84,347,245 (MR) vs 84,347,245 (DuckDB), lệch lớn nhất 0
+[ĐẠT ] V2 Q2a theo zone: 260 zone, lệch số chuyến 0, sai số tương đối doanh thu 3.77e-13
+[ĐẠT ] V3 Q5a ma trận OD: 55,783 cặp OD, lệch lớn nhất 0
+[ĐẠT ] V4 Q1a ngày-giờ: 13,102 ô (ngày, giờ), lệch lớn nhất 0
+[ĐẠT ] V5 Q3a trung vị tốc độ (xấp xỉ): 48 nhóm, sai số tuyệt đối TB 0.017 mph, lớn nhất 0.030 mph (giới hạn: 1 bin = 1 mph)

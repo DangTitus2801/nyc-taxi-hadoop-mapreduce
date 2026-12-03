@@ -1,0 +1,10 @@
+# Thư viện Python cho chuyển đổi dữ liệu, kiểm chứng và trực quan hóa
+duckdb>=1.1
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.13
+geopandas>=1.0
+folium>=0.17
+holidays>=0.50
